@@ -1,1 +1,1 @@
-Welcome to the stetho wiki!
+See the sidebar on the right for available Wiki entries.
