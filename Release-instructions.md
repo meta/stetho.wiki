@@ -80,11 +80,11 @@ VERSION_NAME=X.Y.Z
 
 1. Officially create the PR on github and merge.
 
-1. Go to [https://github.com/facebook/stetho/releases] and click "Draft a new release".
+1. Go to https://github.com/facebook/stetho/releases and click "Draft a new release".
 
 1. Associate the release to the tag you've now merged, use the title "Release X.Y.Z", leave the description section empty.
 
-1. Attach the following JARs:
+1. Attach the following JARs built locally:
     ```
 stetho-X.Y.Z-fatjar.jar
 stetho-X.Y.Z.jar
