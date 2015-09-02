@@ -9,6 +9,7 @@ The previous maintainer expected the next release to be specified in `gradle.pro
 1. Make sure the full project builds:
     ```
 ./gradlew check connectedCheck
+./gradlew installArchives
     ```
 
 1. Smoke test the sample app:
@@ -73,7 +74,7 @@ VERSION_NAME=X.Y.Z
 
 1. Create the final release artifacts:
    ```
-# ./gradlew assemble
+# ./gradlew clean assemble
    ```
 
 1. If there are problems, correct on a different branch with different PRs and then merge them into the release branch!
@@ -94,9 +95,28 @@ stetho-urlconnection-X.Y.Z.jar
 stetho-js-rhino-X.Y.Z.jar
     ```
 
+1. Save/submit the release.
+
 # Release to Maven Central
 
-TODO!
+1. Make sure you have an account with Maven Central by signing up for a JIRA account at: https://issues.sonatype.org/.
+
+1. Create a `~/.gradle.properties` file with your credentials for Maven Central:
+    ```
+repositoryUsername=<yourusername>
+repositoryPassword=<yourpassword>
+    ```
+
+1. Upload using:
+    ```
+# ./gradlew uploadArchives
+    ```
+
+1. _Important_ - Remove the `~/.gradle.properties` file or at least comment out the username/password!  This is necessary because there doesn't seem to be a way to interactively prompt during `./gradlew uploadArchives` or use SSH keys or anything like that.
+
+# Shout it!
+
+Post to Google+ and Twitter using `#androiddev`!  If it's a big release, ask for a retweet from `@fbOpenSource`
 
 # Further reading
 
