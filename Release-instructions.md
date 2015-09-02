@@ -107,10 +107,14 @@ repositoryUsername=<yourusername>
 repositoryPassword=<yourpassword>
     ```
 
-1. Upload using:
+1. Upload to the _staging_ area using:
     ```
 # ./gradlew uploadArchives
     ```
+
+1. Promote the staging release to a real release at: https://oss.sonatype.org/#stagingRepositories.  Find the `comfacebook-*` artifact that matches your upload and select "Close" on the top bar.  This step can take some time to verify the artifact.  Once closed, a "Release" button will be available on the top bar to finalize the process.
+
+1. Habitually refresh http://repo1.maven.org/maven2/com/facebook/stetho/stetho/ until the release appears.
 
 1. _Important_ - Remove the `~/.gradle.properties` file or at least comment out the username/password!  This is necessary because there doesn't seem to be a way to interactively prompt during `./gradlew uploadArchives` or use SSH keys or anything like that.
 
