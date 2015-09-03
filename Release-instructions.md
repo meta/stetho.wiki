@@ -118,6 +118,21 @@ repositoryPassword=<yourpassword>
 
 1. _Important_ - Remove the `~/.gradle.properties` file or at least comment out the username/password!  This is necessary because there doesn't seem to be a way to interactively prompt during `./gradlew uploadArchives` or use SSH keys or anything like that.
 
+# Update the next `-SNAPSHOT` version
+
+1. Edit `gradle.properties` and guess at the next version (usually just bumping the micro version number):
+    ```
+VERSION_NAME=X.Y.ZZ-SNAPSHOT
+    ```
+
+1. Commit as a PR:
+    ```
+git commit -m 'Update to X.Y.ZZ-SNAPSHOT'
+git push -u origin snapshot-X.Y.ZZ
+    ```
+
+1. Go to github and merge the PR.
+
 # Shout it!
 
 Post to Google+ and Twitter using `#androiddev`!  If it's a big release, ask for a retweet from `@fbOpenSource`
