@@ -135,7 +135,7 @@ git push -u origin snapshot-X.Y.ZZ
 
 # Shout it!
 
-Post to Google+ and Twitter using `#androiddev`!  If it's a big release, ask for a retweet from [`@fbOpenSource`](https://twitter.com/fbOpenSource).
+Post to Google+ and Twitter using `#androiddev`!  If it's a big release, ask for a retweet from [@fbOpenSource](https://twitter.com/fbOpenSource).
 
 # Further reading
 
