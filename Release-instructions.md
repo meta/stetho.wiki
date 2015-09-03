@@ -2,7 +2,7 @@
 
 Stetho releases follow the `<major>.<minor>.<micro>` versioning scheme where major version numbers denote substantial rewrites or major architectural shifts, minor versions represent new features or major bug fixes, and micro versions for bug fixes or small maintenance releases.
 
-The previous maintainer expected the next release to be specified in `gradle.properties`, suffixed with `-SNAPSHOT`.  This is merely a hint as to what the next version might be, actual features landed may cause this version number to change.  It is acceptable for the `-SNAPSHOT` version to be decremented.
+The previous maintainer expected the next release version to be specified in `gradle.properties`, suffixed with `-SNAPSHOT`.  This is merely a hint as to what the next version might be, actual features landed may cause this version number to change.  It is acceptable for the `-SNAPSHOT` version to be decremented.
 
 # Smoke test
 
