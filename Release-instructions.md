@@ -51,6 +51,7 @@ upstream	https://github.com/facebook/stetho.git (push)
    ```
 # git log --format=oneline vX.Y.z..
 [ edit CHANGELOG.md accordingly ]
+# git add CHANGELOG.md
 # git commit -m 'Update CHANGELOG.md to vX.Y.Z'
    ```
 
