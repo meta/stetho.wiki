@@ -102,13 +102,16 @@ stetho-js-rhino-X.Y.Z.jar
 
 1. Make sure you have an account with Maven Central by signing up for a JIRA account at: https://issues.sonatype.org/.
 
-1. Create a `~/.gradle/gradle.properties` file with your credentials for Maven Central:
+1. Create and distribute a GPG key if you have not already done so on this machine: http://blog.sonatype.com/2010/01/how-to-generate-pgp-signatures-with-maven
+
+1. Create a `~/.gradle/gradle.properties` file with your credentials for Maven Central and your GPG key:
     ```
 repositoryUsername=<yourusername>
 repositoryPassword=<yourpassword>
+signing.keyId=<KEYID>
+signing.password=<keypassword>
+signing.secretKeyRingFile=/home/<username>/.gnupg/secring.gpg (probably)
     ```
-
-1. Create and distribute a GPG key if you have not already done so on this machine: http://blog.sonatype.com/2010/01/how-to-generate-pgp-signatures-with-maven
 
 1. Upload to the _staging_ area using:
     ```
