@@ -84,7 +84,7 @@ VERSION_NAME=X.Y.Z
 
 1. Go to https://github.com/facebook/stetho/releases and click "Draft a new release".
 
-1. Associate the release to a new tag, "vX.Y.Z", and use the title "Release X.Y.Z".  Leave the description section empty.
+1. Associate the release to a new tag, "`vX.Y.Z`", and use the title "Release X.Y.Z".  Leave the description section empty.
 
 1. Attach the following JARs built locally:
     ```
