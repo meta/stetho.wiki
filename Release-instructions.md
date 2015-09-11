@@ -108,6 +108,8 @@ repositoryUsername=<yourusername>
 repositoryPassword=<yourpassword>
     ```
 
+1. Create and distribute a GPG key if you have not already done so on this machine: http://blog.sonatype.com/2010/01/how-to-generate-pgp-signatures-with-maven
+
 1. Upload to the _staging_ area using:
     ```
 # ./gradlew uploadArchives
