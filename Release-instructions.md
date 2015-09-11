@@ -66,12 +66,11 @@ VERSION_NAME=X.Y.Z
    ```
 # git add -u
 # git commit -m 'Bump version to X.Y.Z'
-# git tag vX.Y.Z # note the 'v'!
    ```
 
-1. Prepare a PR representing the release changes (note `--tags`!):
+1. Prepare a PR representing the release changes:
    ```
-# git push --tags -u origin release-vX.Y.Z
+# git push -u origin release-vX.Y.Z
    ```
 
 1. Create the final release artifacts:
@@ -85,7 +84,7 @@ VERSION_NAME=X.Y.Z
 
 1. Go to https://github.com/facebook/stetho/releases and click "Draft a new release".
 
-1. Associate the release to the tag you've now merged, use the title "Release X.Y.Z", leave the description section empty.
+1. Associate the release to a new tag, "vX.Y.Z", and use the title "Release X.Y.Z".  Leave the description section empty.
 
 1. Attach the following JARs built locally:
     ```
