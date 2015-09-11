@@ -102,7 +102,7 @@ stetho-js-rhino-X.Y.Z.jar
 
 1. Make sure you have an account with Maven Central by signing up for a JIRA account at: https://issues.sonatype.org/.
 
-1. Create a `~/.gradle.properties` file with your credentials for Maven Central:
+1. Create a `~/.gradle/gradle.properties` file with your credentials for Maven Central:
     ```
 repositoryUsername=<yourusername>
 repositoryPassword=<yourpassword>
