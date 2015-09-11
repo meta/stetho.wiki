@@ -64,6 +64,7 @@ VERSION_NAME=X.Y.Z
 
 1. Officially bump the version:
    ```
+# git add -u
 # git commit -m 'Bump version to X.Y.Z'
 # git tag vX.Y.Z # note the 'v'!
    ```
