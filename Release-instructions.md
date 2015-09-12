@@ -76,6 +76,7 @@ VERSION_NAME=X.Y.Z
 1. Create the final release artifacts:
    ```
 # ./gradlew clean assemble
+# ./gradlew fatjarRelease
    ```
 
 1. If there are problems, correct on a different branch with different PRs and then merge them into the release branch!
