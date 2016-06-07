@@ -17,6 +17,10 @@ Then you may need to modify your proguard rules to not name mangle certain Steth
       *;
     }
 
+### How can I include Stetho only in release builds?
+
+See http://www.littlerobots.nl/blog/stetho-for-android-debug-builds-only/ for our recommended approach.  This approach is also used by [stetho-sample](https://github.com/facebook/stetho/tree/master/stetho-sample).
+
 ## Network tab
 
 ### Network traffic doesn't appear with OkHttp even though I'm using `StethoInterceptor`
