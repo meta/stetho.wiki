@@ -7,14 +7,14 @@ The previous maintainer expected the next release version to be specified in `gr
 # Smoke test
 
 1. Make sure the full project builds:
-```
+    ```
     ./gradlew check connectedCheck
     ./gradlew installArchives
-```
+    ```
 1. Smoke test the sample app:
-```
+    ```
     ./gradlew installDebug
-```
+    ```
 1. If there are problems, abort the process and correct.
 
 # Release to GitHub
